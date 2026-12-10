@@ -117,6 +117,8 @@ curl -fsSL https://github.com/wxsimon2022/metaontic-commerce/releases/latest/dow
 - 不写内部重构、CI 调整、依赖升级等无用户感知内容。
 - 保持简短，通常 1 到 3 句话；避免把多个版本的内容混在一起。
 - 不包含密钥、内网地址、账号信息或调试日志。
+- 发布前创建 `docs/desktop/releases/vX.Y.Z.md`；流水线会按标签名读取该文件作为
+  GitHub Release 正文，文件缺失时发布失败。
 
 ## 6. 回滚与故障处理
 

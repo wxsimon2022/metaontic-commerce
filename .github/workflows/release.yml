@@ -205,4 +205,4 @@ jobs:
         with:
           draft: false
           files: dist/*
-          generate_release_notes: true
+          body_path: docs/desktop/releases/${{ github.ref_name }}.md
